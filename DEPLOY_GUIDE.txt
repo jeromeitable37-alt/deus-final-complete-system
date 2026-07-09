@@ -1,0 +1,34 @@
+DEUS FINAL DEPLOY GUIDE
+
+1. Extract ZIP.
+2. Open folder in VS Code.
+3. Rename .env.example to .env.local.
+4. Paste Firebase config.
+5. Run:
+   npm install
+   npm run build
+   npm run dev
+
+6. Create a new GitHub repository.
+7. Push code:
+   git init
+   git status
+   git add .
+   git commit -m "Final DEUS complete system"
+   git branch -M main
+   git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+   git push -u origin main
+
+8. Import GitHub repo to Vercel.
+9. Vercel settings:
+   Framework: Next.js
+   Root Directory: ./
+   Build Command: npm run build
+   Install Command: npm install
+   Output Directory: blank/default
+
+10. Add Vercel Environment Variables from .env.local.
+11. Deploy.
+12. Copy Vercel domain.
+13. Add domain to Firebase Authentication authorized domains.
+14. Test login, admin dashboard, messages, gallery, squads, tryouts.

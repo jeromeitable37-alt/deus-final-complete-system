@@ -1,0 +1,18 @@
+DEUS MEMBER LOGIN GUIDE
+
+Send this to your members:
+
+Please open the DEUS website using Safari or Chrome.
+Do not login inside Messenger/Facebook/Instagram browser because Google may block login.
+
+iPhone:
+1. Copy the DEUS website link.
+2. Open Safari manually.
+3. Paste the website link.
+4. Tap Login with Google.
+
+Android:
+1. Copy the DEUS website link.
+2. Open Chrome manually.
+3. Paste the website link.
+4. Tap Login with Google.
